@@ -10,10 +10,7 @@
 - Тренд импорта: растёт
 - Прогноз: Стабильный прогноз
 - Отрасль: Электроника и техника
-- Период исследования: по 2026 год включительно; прогноз до 2036 года
-- Объём отчёта: 125 стр.
 - Актуальность данных: Декабрь 2026 г.
-- Стоимость: 109 800 ₽
 - Коды ТН ВЭД: 848510, 848520, 848530, 848580
 - Коды ОКПД2: 26.20.16.120
 
@@ -38,6 +35,39 @@
 5. Анализ экспорта
 6. Прогноз рынка 3D принтеров в России
 
+## Игроки рынка
+
+Производители: ООО `РОСАТ`, АО `РОББО`, ООО `ОНСИНТ`, ООО `Ф2 ИННОВАЦИИ`, ООО `РОБОТЕХ`, ЗАО `БИОГРАД`, ООО `ПИКАСО 3Д`, ООО `ТРИДЕКЬЮ`, АО `МЗТО`, ООО `ТОТАЛЗЕД`
+
+Импортные бренды: CREALITY 3D, FLASHFORGE, EOS, ANYCUBIC, HARDLIGHT, SOLIDSCAPE, FORMLABS, FLYINGBEAR, DOWELL, PROJET, RAYSHAPE, PURPLE DANCE, THE COOL TOOL, GEEETECH, JGMAKER
+
+## Соседние рынки
+
+- [Принтеры](https://tebiz.ru/mi/rynok-printerov-v-rossii)
+- [Лазерные принтеры](https://tebiz.ru/mi/rynok-lazernykh-printerov-v-rossii)
+- [Струйные принтеры](https://tebiz.ru/mi/rynok-strujnykh-printerov-v-rossii)
+- [Широкоформатные принтеры](https://tebiz.ru/mi/rynok-shirokoformatnykh-printerov-v-rossii)
+- [Термопринтеры](https://tebiz.ru/mi/rynok-termoprinterov-v-rossii)
+- [Чековые принтеры](https://tebiz.ru/mi/rynok-chekovykh-printerov-v-rossii)
+- [Тонеры и картриджи](https://tebiz.ru/mi/rynok-tonerov-i-kartridzhej-dlya-printerov-v-rossii)
+- [Печатные головки](https://tebiz.ru/mi/rynok-pechatnykh-golovok-v-rossii)
+
+## Справочные материалы
+
+- [Глоссарий терминов анализа рынка](https://github.com/tebiz-group/tebiz-glossarij-rynkov)
+- [Методика расчёта ёмкости рынка](https://github.com/tebiz-group/tebiz-metodika-rascheta-emkosti)
+- [Как посчитать ёмкость рынка](https://github.com/tebiz-group/tebiz-kak-poschitat-emkost)
+- [Классификатор рынков](https://github.com/tebiz-group/tebiz-klassifikator-rynkov)
+- [Каталог рынков Tebiz на GitHub](https://github.com/tebiz-group/tebiz-market-catalog)
+- [Структура отчёта о рынке](https://github.com/tebiz-group/tebiz-report-template)
+- [Каталог рынков на tebiz.ru](https://tebiz.ru/mi/)
+- [Глоссарий на tebiz.ru](https://tebiz.ru/glossarij-rynka)
+- [Ёмкость рынка — разбор](https://tebiz.ru/emkost-rynka)
+
+## Контакт
+
+Tebiz Group — исследования товарных рынков России: [tebiz.ru](https://tebiz.ru).
+
 ## Данные для машинного чтения
 
 - data.json — структурированный паспорт рынка
@@ -48,6 +78,7 @@
 
 - **Версия 2026.1** (28.12.2026): обновление рынка по данным базы Tebiz Group.
 - **Версия 2026.2** (29.12.2026): обновление паспорта рынка и рыночных данных Tebiz Group.
+- **Версия 2027.1** (02.01.2027): обновление паспорта рынка и рыночных данных Tebiz Group.
 
 ## Лицензия
 
